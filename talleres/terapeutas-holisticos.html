@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formación de Terapeutas Holísticos orientada a la práctica profesional interdisciplinaria de atención a la discapacidad.">
+    <title>Formación de Terapeutas Holísticos | Holismo</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --azul-holismo: #3A7BD5;
+            --celeste: #A3C1D9;
+            --crema: #FDFBF7;
+            --texto: #555;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background: var(--crema);
+            margin: 0;
+        }
+
+        .hero-terapeutas {
+            background: linear-gradient(135deg, #3A7BD5, #6098d5);
+            padding: 76px 8% 95px;
+            text-align: center;
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero-terapeutas .etiqueta {
+            display: inline-block;
+            background: rgba(255,255,255,.2);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .hero-terapeutas h1 {
+            font-family: 'Lora', serif;
+            font-size: clamp(31px, 5vw, 52px);
+            line-height: 1.18;
+            margin: 0 auto;
+            max-width: 950px;
+        }
+
+        .hero-terapeutas h2 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: clamp(16px, 2vw, 22px);
+            line-height: 1.5;
+            font-weight: 600;
+            margin: 18px auto 0;
+            max-width: 850px;
+        }
+
+        .hero-datos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .hero-datos span {
+            background: rgba(255,255,255,.16);
+            border: 1px solid rgba(255,255,255,.3);
+            border-radius: 30px;
+            padding: 9px 15px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .contenido-terapeutas {
+            width: min(1050px, 100%);
+            margin: -10px auto 0;
+            padding: 40px 25px 70px;
+        }
+
+        .introduccion {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 42px;
+        }
+
+        .introduccion h2, .titulo-seccion {
+            font-family: 'Lora', serif;
+            color: var(--azul-holismo);
+            font-size: clamp(25px, 3vw, 30px);
+        }
+
+        .introduccion p {
+            color: var(--texto);
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .destinatarios, .bloque {
+            background: white;
+            padding: 28px 32px;
+            border-radius: 18px;
+            border-left: 5px solid var(--azul-holismo);
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.04);
+        }
+
+        .destinatarios h3, .bloque h2, .bloque h3 {
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            margin-top: 0;
+        }
+
+        .destinatarios p, .bloque p {
+            color: #606060;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        .datos-formacion {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin: 30px 0 42px;
+        }
+
+        .dato {
+            background: #edf4fa;
+            border-radius: 16px;
+            padding: 20px 16px;
+            text-align: center;
+        }
+
+        .dato strong {
+            display: block;
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            font-size: 18px;
+            margin-bottom: 7px;
+        }
+
+        .dato span {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .seccion-contenidos {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.04);
+            margin: 35px 0 45px;
+        }
+
+        .seccion-contenidos > h2 {
+            font-family: 'Lora', serif;
+            color: var(--azul-holismo);
+            margin: 0 0 12px;
+            font-size: 27px;
+        }
+
+        .bajada {
+            color: #777;
+            line-height: 1.7;
+            margin-top: 0;
+        }
+
+        .objetivos-lista, .lista-contenidos {
+            list-style: none;
+            padding: 0;
+            margin: 22px 0 0;
+        }
+
+        .objetivos-lista li, .lista-contenidos li {
+            padding: 11px 0;
+            border-bottom: 1px solid #eee;
+            color: #555;
+            line-height: 1.65;
+        }
+
+        .objetivos-lista li:last-child, .lista-contenidos li:last-child {
+            border-bottom: none;
+        }
+
+        .objetivos-lista li::before, .lista-contenidos li::before {
+            content: "✓";
+            color: var(--azul-holismo);
+            font-weight: 700;
+            margin-right: 12px;
+        }
+
+        .encuentros-titulo {
+            text-align: center;
+            font-family: 'Lora', serif;
+            color: var(--azul-holismo);
+            font-size: 29px;
+            margin: 48px 0 10px;
+        }
+
+        .encuentros-subtitulo {
+            text-align: center;
+            color: #888;
+            line-height: 1.7;
+            margin: 0 auto 28px;
+            max-width: 720px;
+        }
+
+        .encuentros {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-bottom: 45px;
+        }
+
+        .encuentro {
+            background: white;
+            border-radius: 17px;
+            padding: 24px;
+            box-shadow: 0 5px 18px rgba(0,0,0,.045);
+            border-top: 4px solid var(--celeste);
+        }
+
+        .encuentro-numero {
+            display: inline-block;
+            color: var(--azul-holismo);
+            background: #edf4fa;
+            border-radius: 20px;
+            padding: 6px 12px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .encuentro h3 {
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            font-size: 19px;
+            line-height: 1.4;
+            margin: 0 0 12px;
+        }
+
+        .encuentro p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 8px 0;
+        }
+
+        .encuentro strong { color: #555; }
+
+        .perfil-final {
+            background: #edf4fa;
+            padding: 32px;
+            border-radius: 20px;
+            margin: 42px 0 35px;
+        }
+
+        .perfil-final h2 {
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            margin-top: 0;
+        }
+
+        .perfil-final p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .cierre {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 40px;
+            padding: 10px 15px;
+        }
+
+        .cierre h2 {
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            font-size: 27px;
+        }
+
+        .cierre p {
+            color: #666;
+            line-height: 1.85;
+        }
+
+        .cta-terapeutas {
+            text-align: center;
+            background: white;
+            padding: 42px 28px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.05);
+            margin-top: 35px;
+        }
+
+        .cta-terapeutas h2 {
+            color: var(--azul-holismo);
+            font-family: 'Lora', serif;
+            font-size: 27px;
+            margin-top: 0;
+        }
+
+        .cta-terapeutas p {
+            color: #666;
+            line-height: 1.8;
+            max-width: 680px;
+            margin: 15px auto 25px;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            transition: .25s;
+            box-shadow: 0 5px 14px rgba(37,211,102,.22);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+            filter: brightness(.96);
+        }
+
+        .volver {
+            display: inline-block;
+            margin-top: 35px;
+            color: var(--azul-holismo);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .volver:hover { text-decoration: underline; }
+
+        @media (max-width: 700px) {
+            .hero-terapeutas {
+                padding: 58px 6% 78px;
+                clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+            }
+
+            .hero-terapeutas h1 { font-size: clamp(29px, 8vw, 40px); }
+            .hero-datos { gap: 8px; }
+            .hero-datos span { font-size: 12px; }
+
+            .contenido-terapeutas { padding: 28px 6% 50px; }
+            .datos-formacion { grid-template-columns: 1fr; gap: 10px; }
+            .dato { padding: 16px; }
+            .destinatarios, .bloque { padding: 23px 21px; }
+            .seccion-contenidos { padding: 25px 21px; }
+            .encuentros { grid-template-columns: 1fr; }
+            .encuentro { padding: 22px; }
+            .perfil-final { padding: 25px 21px; }
+            .cta-terapeutas { padding: 32px 21px; }
+            .btn-whatsapp { width: 100%; max-width: 360px; }
+        }
+
+        @media (max-width: 380px) {
+            .hero-terapeutas .etiqueta { font-size: 10px; letter-spacing: 1px; }
+            .hero-terapeutas h2 { font-size: 16px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="/logo.png" class="logo-header" alt="Holismo">
+
+    <nav class="nav-menu" id="nav-menu">
+        <a href="/">Inicio</a>
+        <a href="/servicios">Servicios</a>
+        <a href="/equipo">Equipo</a>
+        <a href="/talleres/" class="active">Talleres</a>
+        <a href="/contacto">Contacto</a>
+    </nav>
+
+    <div class="menu-hamburguesa" id="menu-toggle" aria-label="Abrir menú" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<section class="hero-terapeutas">
+    <span class="etiqueta">Formación profesional · Holismo</span>
+    <h1>FORMACIÓN DE TERAPEUTAS HOLÍSTICOS</h1>
+    <h2>Orientada a la práctica profesional como equipo interdisciplinario de atención a la discapacidad</h2>
+
+    <div class="hero-datos">
+        <span>9 encuentros</span>
+        <span>3 horas por encuentro</span>
+        <span>Modalidad teórico-vivencial</span>
+    </div>
+</section>
+
+<main class="contenido-terapeutas">
+
+    <section class="introduccion">
+        <h2>Una mirada integral para enriquecer la práctica profesional</h2>
+        <p>
+            La práctica clínica en contextos de discapacidad infantil requiere una mirada amplia,
+            integradora y respetuosa de la complejidad humana. Esta formación propone incorporar
+            herramientas de la Terapia Holística Integrativa para ampliar la comprensión del paciente,
+            su familia y los sistemas en los que participa.
+        </p>
+        <p>
+            Desde este enfoque, el ser humano es comprendido en sus dimensiones física, mental,
+            emocional, espiritual y energética, y en relación con su entorno familiar, social e
+            institucional.
+        </p>
+        <p>
+            La propuesta es complementaria: no busca reemplazar las corrientes teóricas ni los
+            abordajes clínicos de cada disciplina, sino sumar recursos de comprensión, observación
+            y acompañamiento a la práctica interdisciplinaria.
+        </p>
+    </section>
+
+    <section class="destinatarios">
+        <h3>¿A quiénes está dirigida?</h3>
+        <p>
+            A psicólogos/as, psicopedagogos/as, fonoaudiólogos/as, musicoterapeutas,
+            terapeutas ocupacionales y profesionales afines que trabajen o tengan interés
+            en el abordaje interdisciplinario de la salud y la discapacidad.
+        </p>
+    </section>
+
+    <div class="datos-formacion" aria-label="Características de la formación">
+        <div class="dato">
+            <strong>Duración</strong>
+            <span>9 encuentros de 3 horas cada uno</span>
+        </div>
+        <div class="dato">
+            <strong>Modalidad</strong>
+            <span>Teórico-vivencial e interdisciplinaria</span>
+        </div>
+        <div class="dato">
+            <strong>Eje transversal</strong>
+            <span>Ser humano integral, mirada sistémica y actitud terapéutica desde el no-juicio</span>
+        </div>
+    </div>
+
+    <section class="seccion-contenidos">
+        <h2>¿Qué propone esta formación?</h2>
+        <p class="bajada">
+            Ampliar la mirada clínica y fortalecer una práctica consciente, ética y respetuosa
+            de la complejidad humana.
+        </p>
+        <ul class="objetivos-lista">
+            <li>Desarrollar una mirada integral del paciente, contemplando las dimensiones física, mental, emocional, espiritual, energética y sistémica.</li>
+            <li>Comprender la enfermedad y el síntoma como expresiones con sentido dentro de un proceso vital y relacional.</li>
+            <li>Incorporar herramientas para el trabajo con familias y sistemas, especialmente en contextos de discapacidad infantil.</li>
+            <li>Fortalecer la actitud terapéutica basada en la presencia, el no-juicio y la escucha profunda.</li>
+            <li>Reconocer las dinámicas transgeneracionales y su impacto en los procesos de salud, desarrollo y vínculo.</li>
+            <li>Promover la autorregulación emocional y energética del terapeuta y la prevención del desgaste profesional.</li>
+            <li>Integrar herramientas holísticas como complemento del abordaje clínico interdisciplinario.</li>
+            <li>Favorecer una práctica profesional coherente y respetuosa de los límites del rol y del proceso del paciente.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 class="encuentros-titulo">Recorrido de la formación</h2>
+        <p class="encuentros-subtitulo">
+            El programa se organiza en nueve encuentros de tres horas, con integración conceptual,
+            ejes de trabajo y propuestas de aplicación clínica.
+        </p>
+
+        <div class="encuentros">
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 1 · 3 horas</span>
+                <h3>La enfermedad y la discapacidad como camino de sentido</h3>
+                <p><strong>Libro eje:</strong> <em>La enfermedad como camino</em> – Dethlefsen &amp; Dahlke.</p>
+                <p><strong>Ejes:</strong> mirada holística del ser humano; síntoma y discapacidad como lenguaje del sistema; diferencia entre déficit, limitación y sentido; el niño y la familia en el proceso de salud.</p>
+                <p><strong>Aplicación clínica:</strong> lectura simbólica del síntoma en contextos interdisciplinarios, respetando los abordajes específicos de cada disciplina.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 2 · 3 horas</span>
+                <h3>Conciencia, intención y coherencia en la práctica profesional</h3>
+                <p><strong>Libro eje:</strong> <em>Las 7 leyes espirituales del éxito</em> – Deepak Chopra.</p>
+                <p><strong>Ejes:</strong> intención terapéutica y coherencia interna; responsabilidad profesional sin sobrecarga; salud como proceso dinámico; intervención interdisciplinaria desde la coherencia.</p>
+                <p><strong>Aplicación clínica:</strong> ejercicios de intención consciente aplicados al trabajo con niños y familias.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 3 · 3 horas</span>
+                <h3>Presencia y no-juicio: base de la actitud terapéutica</h3>
+                <p><strong>Libro eje:</strong> <em>El poder del ahora</em> – Eckhart Tolle.</p>
+                <p><strong>Ejes:</strong> no-juicio e indiferencia clínica; escucha profunda con niños y familias; regulación emocional del profesional; el terapeuta como espacio seguro.</p>
+                <p><strong>Aplicación clínica:</strong> prácticas de meditación y presencia adaptadas al trabajo clínico cotidiano.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 4 · 3 horas</span>
+                <h3>Creencias, acuerdos internos y vínculo terapéutico</h3>
+                <p><strong>Libro eje:</strong> <em>Los cuatro acuerdos</em> – Don Miguel Ruiz.</p>
+                <p><strong>Ejes:</strong> juicio, expectativa y proyección en la clínica; comunicación consciente en equipos; impacto del lenguaje en niños con discapacidad; acuerdos implícitos en la relación de ayuda.</p>
+                <p><strong>Aplicación clínica:</strong> revisión de acuerdos personales y profesionales en el trabajo con familias.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 5 · 3 horas</span>
+                <h3>Diálogo interno, emoción y acompañamiento terapéutico</h3>
+                <p><strong>Libro eje:</strong> <em>La silla vacía</em> – Mike Boxhall.</p>
+                <p><strong>Ejes:</strong> conflictos internos del niño, la familia y el terapeuta; acompañar sin invadir; regulación emocional en contextos de alta demanda; rol del terapeuta dentro del equipo.</p>
+                <p><strong>Aplicación clínica:</strong> adaptación de la técnica de la silla vacía a contextos de salud y familia.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 6 · 3 horas</span>
+                <h3>Órdenes del amor y ética del ayudar</h3>
+                <p><strong>Libro eje:</strong> <em>Los órdenes de la ayuda</em> – Bert Hellinger.</p>
+                <p><strong>Ejes:</strong> lugar del niño en el sistema familiar; dar y tomar en la relación terapéutica; límites profesionales y jerarquías; prevención de dinámicas de salvataje.</p>
+                <p><strong>Aplicación clínica:</strong> ejercicios sistémicos breves orientados al trabajo interdisciplinario.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 7 · 3 horas</span>
+                <h3>Sanación emocional, cuerpo y energía</h3>
+                <p><strong>Libro eje:</strong> <em>Sanar las emociones</em> – Chris Griscom.</p>
+                <p><strong>Ejes:</strong> memoria emocional y corporal; impacto emocional de la discapacidad en la familia; autorregulación emocional del profesional; prevención del desgaste terapéutico.</p>
+                <p><strong>Aplicación clínica:</strong> ejercicios de conciencia corporal y emocional aplicados al trabajo diario.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 8 · 3 horas</span>
+                <h3>Constelaciones individuales y matrices relacionales</h3>
+                <p><strong>Libro eje:</strong> <em>Constelaciones individuales y sus matrices relacionales</em> – Dr. Eduardo Fain.</p>
+                <p><strong>Ejes:</strong> lealtades invisibles y repeticiones; síntoma del niño como expresión del sistema; intervención individual con mirada sistémica; respeto por el ritmo del sistema familiar.</p>
+                <p><strong>Aplicación clínica:</strong> constelaciones individuales adaptadas al contexto clínico interdisciplinario.</p>
+            </article>
+
+            <article class="encuentro">
+                <span class="encuentro-numero">Encuentro 9 · 3 horas</span>
+                <h3>Integración energética y cierre del proceso formativo</h3>
+                <p><strong>Libro eje:</strong> <em>Radiestesia integral</em> – Ricardo Gerula.</p>
+                <p><strong>Ejes:</strong> percepción energética en contextos terapéuticos; uso ético y consciente de herramientas energéticas; integración de los distintos cuerpos del ser; cierre del recorrido formativo.</p>
+                <p><strong>Aplicación clínica:</strong> práctica básica de radiestesia y trabajo integrador final.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="perfil-final">
+        <h2>¿Qué se espera al finalizar la formación?</h2>
+        <p>
+            Que cada profesional pueda ampliar e integrar su mirada sobre el niño y su familia,
+            articulando su disciplina específica con una comprensión holística del paciente sin
+            perder rigor clínico. Se espera fortalecer una actitud de presencia, no-juicio y respeto,
+            reconocer el impacto de las dinámicas familiares y transgeneracionales, y contar con
+            herramientas para cuidar el propio equilibrio emocional y energético.
+        </p>
+        <p>
+            La formación propone integrar lo holístico como un enfoque complementario, ético y
+            consciente dentro de la práctica profesional cotidiana.
+        </p>
+    </section>
+
+    <section class="cierre">
+        <h2>Una formación para ampliar la mirada y cuidar también a quien acompaña</h2>
+        <p>
+            El recorrido invita a fortalecer al profesional como parte de un sistema mayor,
+            sumando conciencia, presencia y herramientas integradoras al trabajo interdisciplinario
+            con niños y familias.
+        </p>
+    </section>
+
+    <section class="cta-terapeutas">
+        <h2>¿Querés sumarte a la formación?</h2>
+        <p>
+            Escribinos por WhatsApp para recibir información sobre inscripción, fechas,
+            modalidad, aranceles y disponibilidad de vacantes.
+        </p>
+
+        <a
+            class="btn-whatsapp"
+            href="https://www.holismoconsultorios.com.ar/contacto"
+            aria-label="Ir a la página de contacto de Holismo para consultar e inscribirme"
+        >
+            Consultar e inscribirme
+        </a>
+    </section>
+
+    <div style="text-align:center;">
+        <a href="/talleres/" class="volver">← Volver a todos los talleres</a>
+    </div>
+
+</main>
+
+<footer class="footer-holismo" style="
+    background-color:#FDFBF7;
+    padding:40px;
+    text-align:center;
+    border-top:2px solid #A3C1D9;
+    margin-top:30px;
+">
+    <h2 style="
+        font-size:22px;
+        margin-bottom:10px;
+        font-family:'Lora',serif;
+        color:#3A7BD5;
+    ">Holismo</h2>
+
+    <p style="font-size:12px;color:#aaa;">© 2026 • Creado por Nómade</p>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    if (menuToggle && navMenu) {
+        const toggleMenu = () => navMenu.classList.toggle('mostrar');
+        menuToggle.addEventListener('click', toggleMenu);
+        menuToggle.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleMenu();
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
